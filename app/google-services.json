@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "438489801723",
+    "project_id": "ecoscan-e5e53",
+    "storage_bucket": "ecoscan-e5e53.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:438489801723:android:98c58dfea3cb439ed7a15e",
+        "android_client_info": {
+          "package_name": "com.example.ecoscan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "438489801723-c004ile8iheiu9e84a2su789aqg3k42k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ecoscan",
+            "certificate_hash": "8e63f16e9e99a23cd38c7ab49170e56d3e409167"
+          }
+        },
+        {
+          "client_id": "438489801723-sdgi4bb5r06i9ss5i3i348imgfl7a26f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3sgpmGeCF38CcRYli0Z4fH-SYdPea6ng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "438489801723-cvo0f8bal9r0v6sbq5thnivae86povq6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

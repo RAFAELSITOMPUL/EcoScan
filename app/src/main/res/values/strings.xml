@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">EcoScan</string>
+
+    <!-- Web Client ID disamakan dengan client_type 3 di google-services.json -->
+    <string name="default_web_client_id">438489801723-sdgi4bb5r06i9ss5i3i348imgfl7a26f.apps.googleusercontent.com</string>
+
+    <!-- Navbar -->
+    <string name="menu_home">Home</string>
+    <string name="menu_scan">Scan QR</string>
+    <string name="menu_input">Input Data</string>
+    <string name="menu_statistik">Statistik</string>
+    <string name="menu_map">Peta Pick-Up</string>
+    <string name="menu_profile">Profil</string>
+    <string name="menu_reminder">Reminder</string>
+
+    <!-- Form -->
+    <string name="label_kategori">Kategori Sampah</string>
+    <string name="label_berat">Berat Sampah (kg)</string>
+    <string name="label_jenis">Jenis Sampah</string>
+    <string name="btn_simpan">Simpan Data</string>
+    <string name="btn_scan">Scan QR</string>
+
+    <!-- Statistik -->
+    <string name="stat_total">Total Sampah</string>
+    <string name="stat_recycle">Recycled</string>
+    <string name="stat_co2">CO2 Reduced</string>
+
+    <!-- Profile -->
+    <string name="eco_points">Eco Points</string>
+    <string name="level_user">Level</string>
+</resources>
